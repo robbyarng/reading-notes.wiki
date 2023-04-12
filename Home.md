@@ -17,3 +17,6 @@ Questions
 5. BIOS needs to remain operational even when your computer isn’t plugged into a power source. That’s where the battery comes in. When your computer gets unplugged, BIOS relies on the CMOS battery for power.
 [What is a CMOS Battery?](https://www.hp.com/us-en/shop/tech-takes/what-is-cmos-battery-how-to-remove-and-replace)
 
+----
+## Things I want to know more about
+
