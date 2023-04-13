@@ -13,9 +13,15 @@ Questions
 1. Does the WRT54GL model still get updates from Linksys?
 
 ----
-1. 
-1. 
-1. 
+1. Its the "Lil 'ol router that could" that runs Open Source Firmware.
+1. People still buy them for their durableness and for nostalgia. 
+1. The WRT stands for Wireless Router, the 54 indicates speed in Mbps and G is 802.11g. L for Linux.
+1. "Before selling routers, Linksys offered a home networking kit with a 5-port switch and two LAN cards." [The WRT54GL: A 54Mbps router from 2005 still makes millions for Linksys](https://arstechnica.com/information-technology/2016/07/the-wrt54gl-a-54mbps-router-from-2005-still-makes-millions-for-linksys/)
+1. November 1999.
+1. Bill Gates.
+1. Loud protests from customers, and a 1998 Lawsuit.
+1. The FCC rules affected only 5GHz band, so the WRT54GL didn't need to be modded.
+1. It occasionally gets software updates from Linksys. most recent is 01/22/2016.
 
 ----
 ## Things I want to know more about
